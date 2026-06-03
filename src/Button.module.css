@@ -1,0 +1,7 @@
+.primaryButton{
+    background-color: black;
+    color: white;
+    font-weight: 800;
+    padding: 10px 20px;
+    cursor: pointer;
+}
